@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800" height="110" viewBox="0 0 800 110">
+
+    <style>
+        text {
+            font-family: monospace;
+            font-size: 16px;
+            fill: #3fb950;
+        }
+
+        .status {
+            fill: #8b949e;
+        }
+
+        .dot {
+            animation: appear 2s step-end infinite;
+        }
+
+        .dot2 {
+            animation-name: appear2;
+        }
+
+        .dot3 {
+            animation-name: appear3;
+        }
+
+        @keyframes appear {
+            0%, 100% { opacity: 0; }
+            25% { opacity: 1; }
+        }
+
+        @keyframes appear2 {
+            0%, 100% { opacity: 0; }
+            50% { opacity: 1; }
+        }
+
+        @keyframes appear3 {
+            0%, 100% { opacity: 0; }
+            75% { opacity: 1; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .dot { animation: none; }
+        }
+    </style>
+
+    <rect width="800" height="110" rx="8" fill="#0d1117"/>
+
+    <text x="25" y="29">$ exit</text>
+
+    <text x="25" y="57" class="status">Session closed.</text>
+
+    <text x="25" y="85">Learning continues<tspan class="dot">.</tspan><tspan class="dot dot2">.</tspan><tspan class="dot dot3">.</tspan></text>
+
+</svg>

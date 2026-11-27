@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="180" viewBox="0 0 800 180">
+  <style>
+    .terminal { font-family: monospace; font-size: 16px; fill: #3fb950; }
+    .line1 { animation: boot1 10s infinite; }
+    .line2 { animation: boot2 10s infinite; }
+    .line3 { animation: boot3 10s infinite; }
+    .line4 { animation: boot4 10s infinite; }
+    .cursor { animation: blink 1s step-end infinite; }
+    @keyframes boot1 { 0% {opacity:0} 1%, 99% {opacity:1} 100% {opacity:0} }
+    @keyframes boot2 { 0%, 10% {opacity:0} 11%, 99% {opacity:1} 100% {opacity:0} }
+    @keyframes boot3 { 0%, 20% {opacity:0} 21%, 99% {opacity:1} 100% {opacity:0} }
+    @keyframes boot4 { 0%, 30% {opacity:0} 31%, 99% {opacity:1} 100% {opacity:0} }
+    @keyframes blink { 50% {opacity:0} }
+    @media (prefers-reduced-motion: reduce) { .line1,.line2,.line3,.line4,.cursor { animation:none; } }
+  </style>
+  <rect width="800" height="180" rx="8" fill="#0d1117"/>
+  <g class="terminal">
+    <text x="25" y="35" class="line1">[ OK ] Initializing system...</text>
+    <text x="25" y="65" class="line2">[ OK ] Loading development environment...</text>
+    <text x="25" y="95" class="line3">[ OK ] Establishing secure connection...</text>
+    <g class="line4">
+      <text x="25" y="135">$ System ready.<tspan class="cursor"> ▋</tspan></text>
+    </g>
+  </g>
+</svg>
