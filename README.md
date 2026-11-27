@@ -3,20 +3,13 @@
 </div>
 
 ```bash
-fernando@linux:~$ whoami
+flima@fedora:~$ whoami
 Fernando de Lima Gonçalves
 
-fernando@linux:~$ cat about.txt
+flima@fedora:~$ cat about.txt
 Computer Engineering Student @ PUC Minas
 Brazil
 Learning, experimenting and building.
-
-fernando@linux:~$ cat interests.txt
-- Cybersecurity
-- Software Development
-- Embedded Systems
-- Algorithms and Data Structures
-- Computer Architecture
 ```
 
 ### `$ fastfetch`
@@ -25,7 +18,7 @@ fernando@linux:~$ cat interests.txt
              .',;::::;,'.                 flima@fedora
          .';:cccccccccccc:;,.             ------------
       .;cccccccccccccccccccccc;.          OS: Fedora Linux 44
-    .:cccccccccccccccccccccccccc:.        Kernel: Linux x86_64
+    .:cccccccccccccccccccccccccc:.        Kernel: Linux
   .;ccccccccccccc;.:dddl:.;ccccccc;.      Shell: Bash
  .:ccccccccccccc;OWMKOOXMWd;ccccccc:.     DE: GNOME
 .:ccccccccccccc;KMMc;cc;xMMc;ccccccc:.    WM: Mutter (Wayland)
