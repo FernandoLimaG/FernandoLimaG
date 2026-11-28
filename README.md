@@ -57,13 +57,13 @@ studies/
 ### `$ ls ~/technologies`
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=c,cpp,java,spring,postgres,html,css&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=bash,c,cpp,lua,java,spring,postgres,html,css&theme=dark" />
 </p>
 
 ### `$ ls ~/tools`
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=linux,git,github,neovim,vscode,idea,arduino,latex&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=linux,git,github,neovim,vscode,clion,idea,arduino,latex&theme=dark" />
 </p>
 
 ---
