@@ -57,7 +57,7 @@ studies/
 ### `$ ls ~/technologies`
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=bash,c,cpp,lua,java,spring,postgres,html,css&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=assembly,c,cpp,lua,java,spring,postgres,html,css&theme=dark" />
 </p>
 
 ### `$ ls ~/tools`
